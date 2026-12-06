@@ -22,13 +22,13 @@ Leave game recommendations, queue changes, and final selection decisions to the 
 
 1. Collect sources
 Run these three queries and save the search terms and links to the evidence you use.
-"[GAME_NAME]" official rules English PDF
-"[GAME_NAME]" publisher rulebook
-"[GAME_NAME]" official components cards FAQ
+"[GAME_NAME]" board game official rules English PDF
+"[GAME_NAME]" board game publisher rulebook
+"[GAME_NAME]" board game official components cards FAQ
 Look for a publisher or designer page in the first ten visible results for each query. Follow official links for rules, components, FAQs, and errata. Verify that the game and edition match the BGG ID. Use the English base-game edition linked from the current official product or download page. If multiple complete English base-game files are available, choose the most recent explicitly dated file. When dates are identical or all are missing, choose by lexicographic URL order. You may use a CDN or file host linked from the official website. Exclude older editions, retailer mirrors, quick-reference sheets, and unofficial PDFs.
 
 2. Verify the original files and rules
-Open the original PDF. If you can download it, use a tool to count its physical pages and compute the SHA-256 of the original bytes. If the PDF is available only in the browser, save the browser view or evidence extracted from it. Count the physical pages from the PDF itself, without relying on printed page numbers, preview images, or search snippets. The complete original rules and required PDF supplements must total 1–9 physical pages. Count every page, including covers, ads, variants, and pages in other languages. Use the files in full. Link and archive required HTML FAQs or errata separately and exclude them from the PDF page count. Exclude optional expansions from this base-game review.
+Open the original PDF. If you can download it, use a tool to count its physical pages and compute the SHA-256 of the original bytes. If the PDF is available only in the browser, save the browser view or evidence extracted from it. Count the physical pages from the PDF itself, without relying on printed page numbers, preview images, or search snippets. The complete original rules and required PDF supplements must total 4–50 physical pages. If the verified total is below 4 or above 50 pages, use reject_pages and state the verified page count in the reason. Count every page, including covers, ads, variants, and pages in other languages. Use the files in full. Link and archive required HTML FAQs or errata separately and exclude them from the PDF page count. Exclude optional expansions from this base-game review.
 
 For each of the six categories below, cite a verifiable page, section, or diagram.
 - setup — Initialization, player configuration, resources, and starting state.
@@ -42,7 +42,7 @@ Inspect the relevant diagrams or images when the material depends on them. Base 
 3. Write the audit record
 Return one JSON object keyed by the BGG ID as a string, with the record for this game as its value. Include at least bgg_id (an integer), name, queue_position, review_date, queries, and status. If a source is available, also include source_page_url, source_identity, and edition. Use one of these status values.
 - pass — The source, page count, and coverage in all six categories have been verified.
-- reject_pages — The verified total PDF page count exceeds the limit.
+- reject_pages — The verified total PDF page count is outside the 4–50 page range.
 - reject_access — The bounded search is complete and you could not verify an accessible, authoritative set of complete rules. Limit the finding to the search you performed.
 - reject_incomplete — You inspected the material and found that required rules or component data were missing.
 - reject_identity — The files cannot be matched to the candidate game or required edition.

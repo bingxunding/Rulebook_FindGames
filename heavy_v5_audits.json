@@ -1,0 +1,1005 @@
+{
+  "31260": {
+    "bgg_id": 31260,
+    "name": "Agricola",
+    "group": "heavy",
+    "queue_position": 1,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Agricola\" board game official rules English PDF",
+      "\"Agricola\" board game publisher rulebook",
+      "\"Agricola\" board game official components cards FAQ",
+      "\"Lookout Games\" \"Agricola\" rules"
+    ],
+    "status": "pass",
+    "evidence_file": "audit_evidence_v5/31260.md",
+    "pages": 12,
+    "source_identity": "Lookout Games hosts the original English rules on its own official domain; its original-game page identifies 2007 and 1-5 players.",
+    "edition": "Agricola (2007), CSV ID 31260; Lookout Games / English publisher Z-Man Games. Distinct from CSV ID 200680, Agricola (Revised Edition) (2016).",
+    "source_page_url": "https://www.lookout-spiele.de/en/games/agricola.html",
+    "pdf_docs": [
+      {
+        "url": "https://lookout-spiele.de/upload/de_agricola.html_Rules_Agricola_EN.pdf",
+        "pages": 12,
+        "verification": "browser",
+        "evidence": "Opened online with web.open; PDF response reports Number of pages: 12, text covers physical P0-P11, including integrated appendix and credits. No PDF saved."
+      }
+    ],
+    "required_html": [
+      {
+        "url": "https://www.lookout-spiele.de/en/games/agricola.html",
+        "evidence": "Official original-edition identity and downloads; no FAQ entries.",
+        "archive_evidence": "Retrieved 2026-12-05: original Agricola, release 2007, 1-5 players; separately links revised edition."
+      }
+    ],
+    "coverage": {
+      "setup": {
+        "complete": true,
+        "evidence": "PDF pp.2-3, Preparing to play and Starting player: initial farm, hands, player-count configuration, food."
+      },
+      "actions": {
+        "complete": true,
+        "evidence": "PDF pp.3-7 and appendix 1 (pp.9-10): round phases and all action categories."
+      },
+      "terminal": {
+        "complete": true,
+        "evidence": "PDF p.4, End of the game; p.9, Solo version."
+      },
+      "scoring": {
+        "complete": true,
+        "evidence": "PDF pp.4,8: score categories and shared victory on a tie; p.9 solo targets."
+      },
+      "special_rules": {
+        "complete": true,
+        "evidence": "PDF pp.8-12: supply limits, family/solo variants, card clarifications and harvest timing."
+      },
+      "components": {
+        "complete": true,
+        "evidence": "PDF p.1 inventory; pp.2-3,5-7,9-12 explain component structures, card categories/icons, boards, adjacency and effects. Detailed inventory in evidence file."
+      }
+    },
+    "review_notes": [
+      "Convention: choose the initial player by a seeded random draw; the rules leave the choice to the players. Use shared victory for tied scores.",
+      "data_gaps: unillustrated individual occupation/minor-improvement costs, requirements, effect parameters and points; exact printed action-board layout where not illustrated. Implement placeholders within the documented categories."
+    ]
+  },
+  "174430": {
+    "bgg_id": 174430,
+    "name": "Gloomhaven",
+    "group": "heavy",
+    "queue_position": 2,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Gloomhaven\" board game official rules English PDF",
+      "\"Gloomhaven\" board game publisher rulebook",
+      "\"Gloomhaven\" board game official components cards FAQ",
+      "\"Cephalofair Games\" \"Gloomhaven\" rules"
+    ],
+    "status": "reject_identity",
+    "evidence_file": "audit_evidence_v5/174430.md",
+    "source_page_url": "https://cephalofair.com/pages/gloomhaven",
+    "edition": "CSV Gloomhaven (2017), Cephalofair Games; distinct CSV Gloomhaven: Second Edition (2025), ID 390478.",
+    "reason": "The current official English resource page serves Gloomhaven (2025), confirmed by its 2025 first-printing errata and linked Gloomhaven-2025-Rulebook.pdf. Four required queries, additional official-domain searches, the official rules/contents pages, and a successfully fetched 2023 archived official page did not locate an official complete English 2017-edition rulebook. The available current rules cannot be assigned to CSV ID 174430."
+  },
+  "237182": {
+    "bgg_id": 237182,
+    "name": "Root",
+    "group": "heavy",
+    "queue_position": 3,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Root\" board game official rules English PDF",
+      "\"Root\" board game publisher rulebook",
+      "\"Root\" board game official components cards FAQ",
+      "\"Leder Games\" \"Root\" rules"
+    ],
+    "status": "pass",
+    "evidence_file": "audit_evidence_v5/237182.md",
+    "pages": 32,
+    "source_identity": "Leder Games' official resource and product pages link the Shopify-hosted Law of Root (October 13, 2025).",
+    "edition": "Root (2018), CSV ID 237182, Leder Games. No separate revised/second-edition row found among CSV Root matches; current Law applies to the base game's four factions.",
+    "source_page_url": "https://ledergames.com/pages/resources",
+    "pdf_docs": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0106/0162/7706/files/Root_Base_Law_Oct_2025.pdf?v=1774903756",
+        "pages": 32,
+        "verification": "browser",
+        "evidence": "Opened from official link; web PDF metadata reports 32 physical pages (P0-P31). Entire document counted including expansion chapters and index. P.2 says Law and Learning to Play are alternative presentations; Law is authoritative, so no teaching/tutorial PDF is required."
+      }
+    ],
+    "required_html": [
+      {
+        "url": "https://ledergames.com/products/root-a-game-of-woodland-might-and-right",
+        "evidence": "Official base-game identity, rule links and component inventory.",
+        "archive_evidence": "Retrieved 2026-12-05; four base factions, component inventory and October 2025 Law link."
+      },
+      {
+        "url": "https://ledergames.com/pages/faqs/",
+        "evidence": "Root section clarifies printing updates and immediate victory.",
+        "archive_evidence": "Retrieved 2026-12-05; printing changes described as updates to existing base game; 30-point ending clarification."
+      }
+    ],
+    "coverage": {
+      "setup": {
+        "complete": true,
+        "evidence": "Law §5, §§6.3-9.3 (pp.4-10): common and faction-specific setup."
+      },
+      "actions": {
+        "complete": true,
+        "evidence": "Law §§1.4,4,6-9 (pp.2,4-10): turn sequence, shared and faction actions."
+      },
+      "terminal": {
+        "complete": true,
+        "evidence": "Law §3 (p.3): immediate score/dominance wins, ties; §9.2.8 coalition."
+      },
+      "scoring": {
+        "complete": true,
+        "evidence": "Law §3.2 and §§6-9: general and faction scoring; tie precedence in §3.1.1."
+      },
+      "special_rules": {
+        "complete": true,
+        "evidence": "Law §§1-2,7.7,9.2, appendix G and M.1-2 (pp.2-3,7,9,25-28)."
+      },
+      "components": {
+        "complete": true,
+        "evidence": "Law appendix C.1 (p.24) inventory, §§2,4,6-9, appendix G,V (pp.3-10,25-26,28) structures, effects and maps; exact inventory in evidence."
+      }
+    },
+    "review_notes": [
+      "Convention: use seeded uniform randomness for setup and shuffles; keep non-binding negotiations outside compiler state.",
+      "data_gaps: exact fall/winter map graphs, clearing slots and suits; per-level building/sympathy/roost track costs, points and draw bonuses; individual shared-card and quest parameters not printed in Law; battle-die face data. Use placeholders within documented structures."
+    ]
+  },
+  "224517": {
+    "bgg_id": 224517,
+    "name": "Brass: Birmingham",
+    "group": "heavy",
+    "queue_position": 4,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Brass: Birmingham\" board game official rules English PDF",
+      "\"Brass: Birmingham\" board game publisher rulebook",
+      "\"Brass: Birmingham\" board game official components cards FAQ",
+      "\"Roxley\" \"Brass: Birmingham\" rules"
+    ],
+    "status": "pass",
+    "evidence_file": "audit_evidence_v5/224517.md",
+    "pages": 7,
+    "source_identity": "Roxley’s official product page links the Shopify PDF; Roxley is first publisher in CSV.",
+    "edition": "Brass: Birmingham (2018), Roxley, CSV ID 224517; Brass: Lancashire (2007), ID 28720, is a different game. No separate Birmingham edition row found.",
+    "source_page_url": "https://roxley.com/products/brass-birmingham",
+    "pdf_docs": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0246/2190/8043/files/Brass-Birmingham-Rulebook.pdf?v=1758826281",
+        "pages": 7,
+        "verification": "browser",
+        "evidence": "Official link read online by urllib web fetch into memory; pypdf parsed 7 PDF page objects. Printed pages 2-11 are paired spreads; covers/history/tips included. Version v2018.11, official link dated 2018.11.20; metadata production 2025-09-24. No PDF saved."
+      }
+    ],
+    "required_html": [],
+    "coverage": {
+      "setup": {
+        "complete": true,
+        "evidence": "Physical p.3 (printed pp.4-5), Board Setup / Player Area Setup: player-count filtering and initial state."
+      },
+      "actions": {
+        "complete": true,
+        "evidence": "Physical pp.4-6 (printed pp.6-11): rounds and six actions, passing, resources."
+      },
+      "terminal": {
+        "complete": true,
+        "evidence": "Physical p.4, End of Canal & Rail Era / Winning the Game."
+      },
+      "scoring": {
+        "complete": true,
+        "evidence": "Physical p.4: era link/industry scoring, income then money tiebreaks, shared draw."
+      },
+      "special_rules": {
+        "complete": true,
+        "evidence": "Physical pp.4-7: insolvency, era reset, overbuilding, farm breweries, pottery restrictions and introductory variant."
+      },
+      "components": {
+        "complete": true,
+        "evidence": "Physical p.1 inventory; physical pp.3-6 structures, icons, networks, tracks and effects. Physical p.5 visually inspected; inventory in evidence file."
+      }
+    },
+    "review_notes": [
+      "Convention: use seeded shuffles for cards, merchants and initial turn order; base game uses both eras.",
+      "data_gaps: exact map locations/links and market/progress track values; individual location/industry card counts and labels; per-level industry costs, resource requirements, yields, income and points; merchant allocations and printed bonus values where not illustrated."
+    ]
+  },
+  "12333": {
+    "bgg_id": 12333,
+    "name": "Twilight Struggle",
+    "group": "heavy",
+    "queue_position": 5,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Twilight Struggle\" board game official rules English PDF",
+      "\"Twilight Struggle\" board game publisher rulebook",
+      "\"Twilight Struggle\" board game official components cards FAQ",
+      "\"GMT Games\" \"Twilight Struggle\" rules"
+    ],
+    "status": "reject_pages",
+    "evidence_file": "audit_evidence_v5/12333.md",
+    "source_page_url": "https://www.gmtgames.com/p-927-twilight-struggle-deluxe-edition-8th-printing.aspx",
+    "edition": "Twilight Struggle (2005), GMT Games, CSV ID 12333; latest dated complete English base rules found: February 2015 Deluxe/Collector's revision. No separate Deluxe/second-edition CSV row; Red Sea (2022), ID 300192, is a different game.",
+    "pages": 55,
+    "reason": "Verified physical total 55 pages: official February 2015 rules 32 + official FAQ v5 22 + official replacement errata cards 1. All three are linked under the publisher's base-game Living Rules. This exceeds the 4-50 limit; coverage and retrieval audit stages were not reached."
+  },
+  "342942": {
+    "bgg_id": 342942,
+    "name": "Ark Nova",
+    "group": "heavy",
+    "queue_position": 6,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Ark Nova\" board game official rules English PDF",
+      "\"Ark Nova\" board game publisher rulebook",
+      "\"Ark Nova\" board game official components cards FAQ",
+      "\"Feuerland Spiele\" \"Ark Nova\" rules"
+    ],
+    "status": "pass",
+    "evidence_file": "audit_evidence_v5/342942.md",
+    "pages": 33,
+    "source_identity": "Feuerland Spiele and Capstone Games are CSV-listed publishers; their official pages link these base-game rules and supplements.",
+    "edition": "Ark Nova (2021), CSV ID 342942, Feuerland Spiele / Capstone Games. Only one Ark Nova base-game row found. English Capstone Version 1.2 selected over Feuerland Version 1.0; both carry 2021 copyright, with Capstone URL lexicographically first.",
+    "source_page_url": "https://capstone-games.com/products/ark-nova/",
+    "pdf_docs": [
+      {
+        "url": "https://capstone-games.com/cdn/shop/files/Ark-Nova-Rulebook.pdf?v=15269496103518830006",
+        "pages": 20,
+        "verification": "browser",
+        "evidence": "Official rulebook link opened online; web PDF metadata and in-memory PDF parser confirm 20 physical pages, including cover, solo rules and credits."
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0947/3907/1278/files/Ark-Nova-Glossary.pdf?v=1754428544",
+        "pages": 8,
+        "verification": "browser",
+        "evidence": "Official Glossary link opened online; web metadata and in-memory parse confirm 8 physical pages."
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0947/3907/1278/files/Ark-Nova-FAQ-v2.pdf?v=1754428544",
+        "pages": 3,
+        "verification": "browser",
+        "evidence": "Official FAQ link opened online; PDF metadata confirms 3 physical pages including errata."
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0947/3907/1278/files/Ark-Nova-Icon-Overview.pdf?v=1754428545",
+        "pages": 2,
+        "verification": "browser",
+        "evidence": "Official rules repeatedly require this icon-definition supplement for conditions and bonuses. Web reader failed; same URL succeeded via in-memory urllib/PDF parse, 2 physical pages. No PDFs saved."
+      }
+    ],
+    "required_html": [],
+    "coverage": {
+      "setup": {
+        "complete": true,
+        "evidence": "Rules pp.4-5: global/personal setup and player-count adjustments."
+      },
+      "actions": {
+        "complete": true,
+        "evidence": "Rules pp.6-18: action-card strength/rotation, five actions and X-token alternative."
+      },
+      "terminal": {
+        "complete": true,
+        "evidence": "Rules p.19: crossed-track ending/final turns; p.20 solo turn limit."
+      },
+      "scoring": {
+        "complete": true,
+        "evidence": "Rules pp.18-20: final cards, target-number scoring, conservation-project tie break/shared victory, solo victory."
+      },
+      "special_rules": {
+        "complete": true,
+        "evidence": "Glossary pp.1-8; FAQ pp.1-3: timing, enclosure release, abilities, map exceptions; Rules p.20 solo."
+      },
+      "components": {
+        "complete": true,
+        "evidence": "Rules pp.2-3 inventory, pp.6-17 card/tile/board structures; Glossary ability categories and effect syntax; required icon definitions pp.1-2. Detailed inventory in evidence file."
+      }
+    },
+    "review_notes": [
+      "Conventions: seeded random setup; use a face-up discard pile; retain the published immediate/after-finishing effect distinction.",
+      "data_gaps: individual animal/card costs, requirements, effect parameters and scoring thresholds not illustrated; exact zoo-map geometry, printed placement bonuses and enclosure/unique-building shapes where not shown; unillustrated track/bonus values."
+    ]
+  },
+  "120677": {
+    "bgg_id": 120677,
+    "name": "Terra Mystica",
+    "group": "heavy",
+    "queue_position": 7,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Terra Mystica\" board game official rules English PDF",
+      "\"Terra Mystica\" board game publisher rulebook",
+      "\"Terra Mystica\" board game official components cards FAQ",
+      "\"Feuerland Spiele\" \"Terra Mystica\" rules"
+    ],
+    "status": "pass",
+    "evidence_file": "audit_evidence_v5/120677.md",
+    "pages": 20,
+    "source_identity": "Capstone Games’ official product page links this English rulebook; Capstone and Feuerland are CSV-listed publishers.",
+    "edition": "Terra Mystica (2012), CSV ID 120677, Feuerland Spiele / Capstone Games. No other Terra Mystica CSV edition row found. Original base inventory in chosen Capstone file; later Feuerland Big Box-oriented inventory excluded.",
+    "source_page_url": "https://capstone-games.com/products/terra-mystica",
+    "pdf_docs": [
+      {
+        "url": "https://capstone-games.com/cdn/shop/files/EN_terra_mystica_rules-3rd_CG_web.pdf?v=15200505769140123159",
+        "pages": 20,
+        "verification": "browser",
+        "evidence": "Opened from official Rulebook link; online PDF metadata and in-memory PDF parse confirm 20 physical pages, including story cover and integrated six appendices (pp.17-20). Copyright 2012; no later explicit publication date. No PDF saved."
+      }
+    ],
+    "required_html": [
+      {
+        "url": "https://www.feuerland-spiele.de/en/games/terra-mystica/",
+        "evidence": "Official base-game identity and dated Cultist/scoring-tile setup corrections.",
+        "archive_evidence": "Retrieved 2026-12-05: 14 factions; 2013 Cultist clarification and scoring-tile setup correction; starting-VP rebalance described as recommendation."
+      }
+    ],
+    "coverage": {
+      "setup": {
+        "complete": true,
+        "evidence": "Rules pp.4-6,8: introductory/variable setup, faction-board fields, initial placements and resources."
+      },
+      "actions": {
+        "complete": true,
+        "evidence": "Rules pp.8-15: round phases and eight actions, power circulation/conversions."
+      },
+      "terminal": {
+        "complete": true,
+        "evidence": "Rules p.16: end after all players pass in sixth round."
+      },
+      "scoring": {
+        "complete": true,
+        "evidence": "Rules pp.7,14-16,18-20: action/round/faction scoring, final cult/area/resource scoring, shared ties."
+      },
+      "special_rules": {
+        "complete": true,
+        "evidence": "Rules pp.10-15 and appendices I-VI pp.17-20; official HTML Cultist/scoring-setup corrections."
+      },
+      "components": {
+        "complete": true,
+        "evidence": "Rules p.3 inventory, pp.4-6,8-15 board/track/icon usage, pp.17-20 all tile/card categories and 14 faction abilities. Detailed quantities in evidence."
+      }
+    },
+    "review_notes": [
+      "Conventions: use a seeded random choice if nobody can establish the garden-based initial-player rule; choose variable main-game setup. Optional rebalanced starting-VP recommendation and mini-expansion excluded.",
+      "data_gaps: exact base-map terrain/river/bridge graph; unillustrated faction starting resources, bowl distribution, upgrade costs, shipping rewards and per-level income values. Tile effects and faction ability categories are explained in integrated appendices."
+    ]
+  },
+  "162886": {
+    "bgg_id": 162886,
+    "name": "Spirit Island",
+    "group": "very_heavy",
+    "queue_position": 1,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Spirit Island\" board game official rules English PDF",
+      "\"Spirit Island\" board game publisher rulebook",
+      "\"Spirit Island\" board game official components cards FAQ",
+      "\"Greater Than Games\" \"Spirit Island\" rules"
+    ],
+    "status": "pass",
+    "evidence_file": "audit_evidence_v5/162886.md",
+    "pages": 32,
+    "source_identity": "Greater Than Games' official base-game page links the Dropbox core rulebook. Designer R. Eric Reuss' own site links the Querki FAQ, which identifies him as its maintainer.",
+    "edition": "Spirit Island (2017), Greater Than Games, LLC, CSV ID 162886; designer and publisher both identify 2017. Horizons of Spirit Island (2022), ID 367498, is a separate CSV game and excluded.",
+    "source_page_url": "https://shop.greaterthangames.com/products/spirit-island",
+    "pdf_docs": [
+      {
+        "url": "https://www.dropbox.com/scl/fi/5wzghwnbsi39msyy6vvox/Spirit-Island-CORE-Rulebook.pdf?dl=0&rlkey=86i7aofqbzhulezjr7z0ssyff&st=iqv6wpml",
+        "pages": 32,
+        "verification": "browser",
+        "evidence": "Opened official Dropbox link; its HTML viewer was a shell. Same linked file delivered using dl=1 was fetched online into memory: pypdf and PDFium confirm 32 physical pages. PDF metadata modified 2018-09-27; all pages counted, including cover, lore, glossary and back-cover icons. No PDF saved."
+      }
+    ],
+    "required_html": [
+      {
+        "url": "https://querki.net/raw/darker/spirit-island-faq/Important-Errata",
+        "evidence": "Core starting-Blight correction.",
+        "archive_evidence": "Retrieved 2026-12-05; Core starting-Blight correction."
+      },
+      {
+        "url": "https://querki.net/raw/darker/spirit-island-faq/Older-Errata-and-Updates",
+        "evidence": "Core rulebook/component corrections for earlier printings.",
+        "archive_evidence": "Retrieved 2026-12-05; Core rulebook/component corrections for earlier printings."
+      },
+      {
+        "url": "https://querki.net/raw/darker/spirit-island-faq/Errata",
+        "evidence": "Current base-game timing and Blight errata.",
+        "archive_evidence": "Retrieved 2026-12-05; Current base-game timing and Blight errata."
+      },
+      {
+        "url": "https://querki.net/raw/darker/spirit-island-faq/Summary-of-Action-rules",
+        "evidence": "Designer FAQ definitions of action trees, triggers, modifiers, nested actions and victory timing.",
+        "archive_evidence": "Retrieved 2026-12-05; Designer FAQ definitions of action trees, triggers, modifiers, nested actions and victory timing."
+      },
+      {
+        "url": "https://querki.net/raw/darker/spirit-island-faq/Rules-semi-commonly-misplayed",
+        "evidence": "Setup, elements, targeting and Invader-action clarifications.",
+        "archive_evidence": "Retrieved 2026-12-05; Setup, elements, targeting and Invader-action clarifications."
+      }
+    ],
+    "coverage": {
+      "setup": {
+        "complete": true,
+        "evidence": "PDF pp.6-7 plus designer Important Errata: island, decks, spirits and extra starting Blight."
+      },
+      "actions": {
+        "complete": true,
+        "evidence": "PDF pp.8-10,13-19: simultaneous phases, powers, Invader actions, growth and effect resolution."
+      },
+      "terminal": {
+        "complete": true,
+        "evidence": "PDF p.12: terror-dependent wins, loss conditions and sacrifice victory; designer action-tree timing clarification."
+      },
+      "scoring": {
+        "complete": true,
+        "evidence": "PDF pp.12,23: cooperative victory/defeat and optional difficulty/performance score."
+      },
+      "special_rules": {
+        "complete": true,
+        "evidence": "PDF pp.14-19,22-23,30-32: thresholds, repeats, solo/adversary/scenario; designer current/older errata and action definitions."
+      },
+      "components": {
+        "complete": true,
+        "evidence": "PDF pp.4-5 inventory, pp.6-19,22-23,30-32 component fields, icons, ability categories, maps and panels. Official publisher inventory corroborates quantities; detailed inventory in evidence."
+      }
+    },
+    "review_notes": [
+      "Conventions: serialize mutually agreed simultaneous actions in chosen legal order; use the published fallback decision ownership if consensus fails; apply core errata.",
+      "data_gaps: unillustrated individual Power/Fear/Blight-card parameters and effect payloads; Spirit-specific setup/growth/track/innate values; adversary level and scenario data; exact island/thematic map layouts and setup icons."
+    ]
+  },
+  "96848": {
+    "bgg_id": 96848,
+    "name": "Mage Knight Board Game",
+    "group": "very_heavy",
+    "queue_position": 2,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Mage Knight Board Game\" board game official rules English PDF",
+      "\"Mage Knight Board Game\" board game publisher rulebook",
+      "\"Mage Knight Board Game\" board game official components cards FAQ",
+      "\"WizKids\" \"Mage Knight Board Game\" rules"
+    ],
+    "status": "reject_incomplete",
+    "evidence_file": "audit_evidence_v5/96848.md",
+    "source_page_url": "https://wizkids.com/mage-knight/",
+    "edition": "Mage Knight Board Game (2011), WizKids (I), CSV ID 96848; official standard edition SKU 70495 released November 2011. Mage Knight (2000), Dungeons (2002), and Conquest (2002) are different CSV games.",
+    "pages": 43,
+    "missing": [
+      "components.1"
+    ],
+    "reason": "Official standard-edition rules, walkthrough and FAQ are readable in archived snapshots of exact publisher-linked URLs (20+20+3=43 pages). All six coverage categories were checked. Overall inventory totals and several per-type counts are given, but quantities for the separate Spell, Artifact, Wound, Regular/Elite Unit, Day/Night Tactic decks, Shield tokens and individual enemy/ruin token sets are absent from the opened official material. Thus components.1 fails; component quantities are not permitted placeholder gaps."
+  },
+  "182028": {
+    "bgg_id": 182028,
+    "name": "Through the Ages: A New Story of Civilization",
+    "group": "very_heavy",
+    "queue_position": 3,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Through the Ages: A New Story of Civilization\" board game official rules English PDF",
+      "\"Through the Ages: A New Story of Civilization\" board game publisher rulebook",
+      "\"Through the Ages: A New Story of Civilization\" board game official components cards FAQ",
+      "\"Czech Games Edition\" \"Through the Ages: A New Story of Civilization\" rules"
+    ],
+    "status": "reject_incomplete",
+    "evidence_file": "audit_evidence_v5/182028.md",
+    "source_page_url": "https://www.czechgames.com/games/through-the-ages-a-new-story-of-civilization",
+    "edition": "2015 A New Story of Civilization, Czech Games Edition, CSV 182028; separate 2006 A Story of Civilization CSV 25613 excluded.",
+    "pages": 36,
+    "missing": [
+      "components.1"
+    ],
+    "reason": "Code of Laws (12 physical pages) and required component-teaching Handbook (24) are accessible official CGE PDFs, total 36. All coverage categories were checked. Official product/press inventories give 179 civil and 150 military cards, but not the quantity of each of the eight separate age-specific decks required by Code of Laws p.2. No official card inventory resolving that breakdown was found; components.1 fails."
+  },
+  "220308": {
+    "bgg_id": 220308,
+    "name": "Gaia Project",
+    "group": "very_heavy",
+    "queue_position": 4,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Gaia Project\" board game official rules English PDF",
+      "\"Gaia Project\" board game publisher rulebook",
+      "\"Gaia Project\" board game official components cards FAQ",
+      "\"Feuerland Spiele\" \"Gaia Project\" rules"
+    ],
+    "status": "pass",
+    "evidence_file": "audit_evidence_v5/220308.md",
+    "pages": 32,
+    "source_identity": "Feuerland is the original publisher; co-publisher Capstone official product page links the chosen base rulebook. English Automa PDF is hosted on Feuerland’s own domain, clearly identified for this base game.",
+    "edition": "Gaia Project (2017), Feuerland Spiele / Capstone, CSV 220308. No alternate Gaia Project base-edition row found; Lost Fleet expansion excluded.",
+    "source_page_url": "https://capstone-games.com/products/gaia-project/",
+    "pdf_docs": [
+      {
+        "url": "https://capstone-games.com/cdn/shop/files/Gaia-Project-Rules-CG.0609sm2_1.pdf?v=15399621975902927537",
+        "pages": 24,
+        "verification": "browser",
+        "evidence": "Opened publisher-linked PDF online; web reader reports 24 physical pages, corroborated by in-memory PDFium and pypdf. All appendices included. No PDF saved."
+      },
+      {
+        "url": "https://www.feuerland-spiele.de/fileadmin/game/Gaia_Project/Gaia_Project_Automa_rules_EN_Web.pdf",
+        "pages": 8,
+        "verification": "browser",
+        "evidence": "Opened official English solo rules online; web reader and in-memory PDF objects verify 8 physical pages, including cover, diagrams and difficulty rules. No PDF saved."
+      }
+    ],
+    "required_html": [
+      {
+        "url": "https://www.feuerland-spiele.de/spiele/gaia-project/",
+        "evidence": "Official federation FAQ: power tokens for satellites cannot be taken from Gaia area.",
+        "archive_evidence": "Retrieved 2026-12-05; Hinweise / Errata / FAQ explicitly answers no to using power from Gaia bowl to form satellite federation."
+      }
+    ],
+    "coverage": {
+      "setup": {
+        "complete": true,
+        "evidence": "Base pp.4–7,19; Automa pp.2–3: map/player-count, faction resources/structures, tracks/offers, initial choices, solo modifications."
+      },
+      "actions": {
+        "complete": true,
+        "evidence": "Base pp.9–17,20–24; Automa pp.4–8: four phases, ten action types, legal costs, federations, research, charge power, passing and automated selections."
+      },
+      "terminal": {
+        "complete": true,
+        "evidence": "Base pp.10,17–18: six rounds, all players pass, skip final cleanup and score; Automa p.8 applies end scoring."
+      },
+      "scoring": {
+        "complete": true,
+        "evidence": "Base pp.8,18,23–24: round/tech/booster scoring, final objectives, research/resources, shared-win ties; Automa pp.1,5,8."
+      },
+      "special_rules": {
+        "complete": true,
+        "evidence": "Base pp.17,19–24: passive timing, faction exceptions, research, icon appendices; Automa all pp.1–8; official federation/Gaia-area FAQ."
+      },
+      "components": {
+        "complete": true,
+        "evidence": "Base pp.2–7,9–24 and Automa pp.2–8 provide full per-type inventory, fields/icons, effect categories and board/track usage; detailed quantities in evidence."
+      }
+    },
+    "review_notes": [
+      "Conventions: use a seeded first-player choice (base p.4 leaves method open); fix one legal published variable-map setup and chosen solo difficulty for reproducible tests.",
+      "data_gaps: exact planet/hex layouts of sector tiles; unillustrated faction-board initial resources, income and printed track values; individual Automa decision-card directions, range, setup and VP parameters."
+    ]
+  },
+  "233078": {
+    "bgg_id": 233078,
+    "name": "Twilight Imperium: Fourth Edition",
+    "group": "very_heavy",
+    "queue_position": 5,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Twilight Imperium: Fourth Edition\" board game official rules English PDF",
+      "\"Twilight Imperium: Fourth Edition\" board game publisher rulebook",
+      "\"Twilight Imperium: Fourth Edition\" board game official components cards FAQ",
+      "\"Fantasy Flight Games\" \"Twilight Imperium: Fourth Edition\" rules"
+    ],
+    "status": "reject_pages",
+    "evidence_file": "audit_evidence_v5/233078.md",
+    "source_page_url": "https://www.fantasyflightgames.com/product/twilight-imperium-fourth-edition/",
+    "edition": "Twilight Imperium: Fourth Edition (2017), Fantasy Flight Games, CSV 233078; 1997 first, 2000 second and 2005 third editions are separate rows and excluded.",
+    "pages": 62,
+    "reason": "Verified base-game Learn to Play 24 physical pages plus base Living Rules Reference v1.3 dated 05/04/20 (38 physical pages, including FAQ/errata) =62, exceeding 50. Prophecy of Kings v2.0 reference and optional expansion/Codex files excluded. Stopped at page gate; E and F not evaluated."
+  },
+  "115746": {
+    "bgg_id": 115746,
+    "name": "War of the Ring: Second Edition",
+    "group": "very_heavy",
+    "queue_position": 6,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"War of the Ring: Second Edition\" board game official rules English PDF",
+      "\"War of the Ring: Second Edition\" board game publisher rulebook",
+      "\"War of the Ring: Second Edition\" board game official components cards FAQ",
+      "\"Ares Games\" \"War of the Ring: Second Edition\" rules"
+    ],
+    "status": "reject_pages",
+    "evidence_file": "audit_evidence_v5/115746.md",
+    "source_page_url": "https://www.aresgames.eu/games/war-of-the-ring-line/war-of-the-ring-second-edition",
+    "edition": "Second Edition (2011), Ares Games, CSV 115746; 2004 original, 1977 SPI, 2009 Games Workshop and 2022 Card Game rows excluded.",
+    "pages": 51,
+    "reason": "Archived exact official Ares rulebook and FAQ downloads successfully opened in memory: rulebook48 physical pages + FAQ v1.2 (09.09.2014)3 =51, exceeding50. The FAQ includes base errata/card clarifications and embedded expansion material; all physical pages count. E and F skipped at page gate."
+  },
+  "62219": {
+    "bgg_id": 62219,
+    "name": "Dominant Species",
+    "group": "very_heavy",
+    "queue_position": 7,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Dominant Species\" board game official rules English PDF",
+      "\"Dominant Species\" board game publisher rulebook",
+      "\"Dominant Species\" board game official components cards FAQ",
+      "\"GMT Games\" \"Dominant Species\" rules"
+    ],
+    "status": "pass",
+    "evidence_file": "audit_evidence_v5/62219.md",
+    "pages": 20,
+    "source_identity": "GMT Games official product page links the current Third Printing English rulebook on its GMT website assets S3 bucket; identical 2012 rulebook also available on GMT own domain.",
+    "edition": "Dominant Species (2010), GMT Games, CSV62219; same base game through later printings. Separate Marine (2021,262941) and Card Game (2012,96260) excluded.",
+    "source_page_url": "https://www.gmtgames.com/p-909-dominant-species-6th-printing.aspx",
+    "pdf_docs": [
+      {
+        "url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/domspecies/DS3_Rulebook-web_FINAL.pdf",
+        "pages": 20,
+        "verification": "browser",
+        "evidence": "Opened official current linked file online; web reader reports20 physical pages and pypdf page tree independently confirms20 after in-memory fetch at21:14:17 UTC. Includes glossary, optional variants, card clarifications, credits and endgame. No PDF saved."
+      }
+    ],
+    "required_html": [],
+    "coverage": {
+      "setup": {
+        "complete": true,
+        "evidence": "PDF pp.4–5: board/tiles, animal/player-count piece allocation, deck with Ice Age on bottom, elements, starting species and initiative."
+      },
+      "actions": {
+        "complete": true,
+        "evidence": "PDF pp.6–16,20: dominance/matching, planning/execution/reset, all12 action categories and legal board changes."
+      },
+      "terminal": {
+        "complete": true,
+        "evidence": "PDF pp.19–20: Ice Age ends current turn after remaining Domination, Extinction/Survival then final scoring."
+      },
+      "scoring": {
+        "complete": true,
+        "evidence": "PDF pp.3,8,13–16,18,20: bonus/tile/Survival scoring, VP track, final tiles and food-chain tie-break."
+      },
+      "special_rules": {
+        "complete": true,
+        "evidence": "PDF pp.7–8,11–20: animal exceptions, dominance claims, limits, default elements, eliminations vs gene-pool return, card-specific clarifications and optional 2/3-player rules."
+      },
+      "components": {
+        "complete": true,
+        "evidence": "PDF pp.2–8,10–20: full type inventory, card/animal/element structures, effect categories and connected tile/board/track operations; component table in evidence."
+      }
+    },
+    "review_notes": [
+      "Conventions: use seeded random animal assignment and shuffles where chosen; serialize each legally available dominance claim explicitly, following p.7 (dominance is claimed rather than automatically reassigned).",
+      "data_gaps: unillustrated individual Dominance-card payloads/parameters and animal-display default element values; exact physical terrain-face and element-icon distribution; untranscribed printed action-space, bonus-track and tile-scoring values."
+    ]
+  },
+  "175914": {
+    "bgg_id": 175914,
+    "name": "Food Chain Magnate",
+    "group": "very_heavy",
+    "queue_position": 8,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Food Chain Magnate\" board game official rules English PDF",
+      "\"Food Chain Magnate\" board game publisher rulebook",
+      "\"Food Chain Magnate\" board game official components cards FAQ",
+      "\"Lucky Duck Games\" \"Food Chain Magnate\" rules"
+    ],
+    "status": "reject_identity",
+    "evidence_file": "audit_evidence_v5/175914.md",
+    "source_page_url": "https://www.splottershop.com/products/food-chain-magnate",
+    "edition": "CSV175914 Food Chain Magnate (2015), first publisher Lucky Duck Games with Splotter Spellen also listed; audited identity target is original2015 title, confirmed by original publisher product page.",
+    "reason": "Original publisher Splotter identifies its unchanged game as the2015 release but supplies no original English PDF on the live or checked archived product page. Lucky Duck official English material is explicitly Special/Deluxe Edition with a different physical inventory (e.g.5CEO/15reserve cards and miniatures/milestone boards). Its40-page file could be read, but cannot be matched to the original2015 row’s component edition. Official/archive searches found no original publisher-hosted English rules; third-party copies were excluded."
+  },
+  "185343": {
+    "bgg_id": 185343,
+    "name": "Anachrony",
+    "group": "very_heavy",
+    "queue_position": 9,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Anachrony\" board game official rules English PDF",
+      "\"Anachrony\" board game publisher rulebook",
+      "\"Anachrony\" board game official components cards FAQ",
+      "\"Mindclash Games\" \"Anachrony\" rules"
+    ],
+    "status": "reject_pages",
+    "evidence_file": "audit_evidence_v5/185343.md",
+    "source_page_url": "https://mindclashgames.com/our-games/anachrony/",
+    "edition": "Anachrony (2017), Mindclash Games, CSV185343,1–4players. Publisher confirms Essential Edition is the existing core game repackaged; no separate CSV edition row. Latest2021 core and updated Chronobot files used.",
+    "pages": 52,
+    "reason": "Latest explicitly dated2021 English core rules28 physical pages + required solo Chronobot rules in combined Chronobot/Chronossus file24 =52, exceeding50. The2019 spread-layout core PDF is15physical pages but is older and not selected. All embedded expansion/other-solo pages in the required supplement count. E and F skipped at page gate."
+  },
+  "25613": {
+    "bgg_id": 25613,
+    "name": "Through the Ages: A Story of Civilization",
+    "group": "very_heavy",
+    "queue_position": 10,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Through the Ages: A Story of Civilization\" board game official rules English PDF",
+      "\"Through the Ages: A Story of Civilization\" board game publisher rulebook",
+      "\"Through the Ages: A Story of Civilization\" board game official components cards FAQ",
+      "\"Czech Board Games\" \"Through the Ages: A Story of Civilization\" rules"
+    ],
+    "status": "reject_identity",
+    "evidence_file": "audit_evidence_v5/25613.md",
+    "source_page_url": "https://www.czechboardgames.com/hry/through-the-ages/",
+    "edition": "Original2006 A Story of Civilization, Czech Board Games, CSV25613. A New Story of Civilization2015 is separate CSV182028 and excluded.",
+    "reason": "Czech Board Games original product page and its2016 archived snapshot were opened; English/German/Czech rules links are empty # anchors. Current CGE official page serves A New Story of Civilization2015, which has its own CSV182028 row. Required searches, targeted publisher searches and archived official download/page checks found no official complete English2006 file. The2015 rules cannot substitute."
+  },
+  "12493": {
+    "bgg_id": 12493,
+    "name": "Twilight Imperium: Third Edition",
+    "group": "very_heavy",
+    "queue_position": 11,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Twilight Imperium: Third Edition\" board game official rules English PDF",
+      "\"Twilight Imperium: Third Edition\" board game publisher rulebook",
+      "\"Twilight Imperium: Third Edition\" board game official components cards FAQ",
+      "\"Fantasy Flight Games\" \"Twilight Imperium: Third Edition\" rules"
+    ],
+    "status": "reject_pages",
+    "evidence_file": "audit_evidence_v5/12493.md",
+    "source_page_url": "https://www.fantasyflightgames.com/more/product-document-archive/",
+    "edition": "Third Edition2005,Fantasy Flight Games,CSV12493; Fourth2017(233078),Second2000(26055),original1997(24),Armada2001(2902) excluded.",
+    "pages": 59,
+    "reason": "Official archive base rules44 physical pages plus required FAQ/Errata v2.5 dated3/27/2012 with15 physical pages =59, exceeding50. The FAQ embeds expansion sections, which remain part of the counted file. Standalone expansions/variants/maps excluded. E and F skipped at page gate."
+  },
+  "251247": {
+    "bgg_id": 251247,
+    "name": "Barrage",
+    "group": "very_heavy",
+    "queue_position": 12,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Barrage\" board game official rules English PDF",
+      "\"Barrage\" board game publisher rulebook",
+      "\"Barrage\" board game official components cards FAQ",
+      "\"Cranio Creations\" \"Barrage\" rules"
+    ],
+    "status": "reject_retrieval",
+    "evidence_file": "audit_evidence_v5/251247.md",
+    "source_page_url": "https://craniocreations.com/products/barrage-eng",
+    "edition": "Barrage (2019), Cranio Creations, CSV251247. No separate edition row; Barrage Battle (2016,198135) is a different game.",
+    "reason": "Required English Automa rulebook could not be read: original official High/Low URLs timed out on three spaced attempts each; their exact archived PDFs were truncated to 1,048,576 bytes on repeated attempts and both PDF parsers failed. The later 2021 official High URL also timed out on three attempts and has no exact archive snapshot. Core rules verified at28 physical pages, but the complete required total is unverified. This is a retrieval failure, not a finding about rules completeness."
+  },
+  "125153": {
+    "bgg_id": 125153,
+    "name": "The Gallerist",
+    "group": "very_heavy",
+    "queue_position": 13,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"The Gallerist\" board game official rules English PDF",
+      "\"The Gallerist\" board game publisher rulebook",
+      "\"The Gallerist\" board game official components cards FAQ",
+      "\"Eagle-Gryphon Games\" \"The Gallerist\" rules"
+    ],
+    "status": "pass",
+    "evidence_file": "audit_evidence_v5/125153.md",
+    "pages": 20,
+    "source_identity": "Eagle-Gryphon Games official product page links the English Google Drive folder; its listed public2022 rulebook is the original base game's current rules. Publisher inventory and rulebook agree.",
+    "edition": "The Gallerist (2015), Eagle-Gryphon Games, CSV125153. No alternative edition row found. The2022 rulebook is a later rules printing of the same original game, not a separately catalogued edition.",
+    "source_page_url": "https://www.eagle-gryphon.com/collections/shop-products/products/the-gallerist-complete-bundle?_fid=7affbf44c&_pos=177&_ss=c",
+    "pdf_docs": [
+      {
+        "url": "https://drive.google.com/uc?export=download&id=1rQ1xDNON7WMAYPe2byPXp02yTRUDol2v",
+        "pages": 20,
+        "verification": "browser",
+        "evidence": "Followed publisher English folder; read its named The_Gallerist_rulebook_2022_v1_Public.pdf via public download endpoint, redirected to drive.usercontent.google.com. In-memory pypdf page tree counted20 physical pages at21:41:25UTC. All20 read; PDFium renderspp4,6,13 inspected for icons21:42:09UTC. Copyright2022, metadata July2022. No PDF saved."
+      }
+    ],
+    "required_html": [
+      {
+        "url": "https://www.eagle-gryphon.com/collections/shop-products/products/the-gallerist-complete-bundle?_fid=7affbf44c&_pos=177&_ss=c",
+        "evidence": "Official Components and Rulebooks & Downloads sections establish provenance, quantities and optional bundle extras.",
+        "archive_evidence": "Retrieved2026-12-05; English rulebook folder link and base inventory, Scoring Expansion14tiles and Upgrade Pack separately listed."
+      }
+    ],
+    "coverage": {
+      "setup": {
+        "complete": true,
+        "evidence": "PDFpp1–3: complete inventory, board diagram, player-count reductions, artists/art/market/deck/visitors, initial10money/10influence and assistants, random start and reverse-order location choice."
+      },
+      "actions": {
+        "complete": true,
+        "evidence": "PDFpp4–13,17–18: clockwise rounds, location moves,8 location actions, executive visitor/contract actions, displacement, legal resources/access, transactions and assistants."
+      },
+      "terminal": {
+        "complete": true,
+        "evidence": "PDFp5: two of ticket exhaustion/two celebrity artists/empty visitor bag; finish round plus final turn; p16 separate solo ticket exhaustion and extra action."
+      },
+      "scoring": {
+        "complete": true,
+        "evidence": "PDFpp14–16,20: intermediate visitors, market majorities/auction, works/goals/reputation/influence, money victory and three successive ties/shared win; solo tiers."
+      },
+      "special_rules": {
+        "complete": true,
+        "evidence": "PDFpp2–3,5–16: finite components exceptmoney, collectors limit, kick-out/self-kick/assistant return, commissions, masterpiece fourth slot, replacement tickets and no same-color pair, deck recycle, influence caps/payment, scoring order/ties and embedded solo."
+      },
+      "components": {
+        "complete": true,
+        "evidence": "PDFp1 and publisher inventory supply all type quantities; pp2–4 board/mat/visitor fields; pp5–18 contract/art/artist/promotion/market fields and generic bonus categories via text, icon diagrams and worked examples; p20 all reputation-effect categories. Details in evidence."
+      }
+    },
+    "review_notes": [
+      "Conventions: seed random setup/shuffles and choose among legal ties explicitly; multiplayer first player is random per p3, while solo ticket-stack ties permit player choice per p16. Use the base20-page rules; optional8-page expansion pack and physical scoring pawn are unnecessary.",
+      "data_gaps: individual Work-of-Art ticket/fame parameters; artist starting Fame, printed Fame/star thresholds and starting promotion values; individual contract art-form/bonus assignments and Curator/Art Dealer collection goals; Artist-bonus tile payload assignments; exact printed player-mat costs, benefits and art-value mapping; Influence-track money/fame icon positions and endgame amounts; exact board bonus allocations and market column rewards not transcribed. All associated field structures and effect categories are defined."
+    ]
+  },
+  "184267": {
+    "bgg_id": 184267,
+    "name": "On Mars",
+    "group": "very_heavy",
+    "queue_position": 14,
+    "review_date": "2026-12-05",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"On Mars\" board game official rules English PDF",
+      "\"On Mars\" board game publisher rulebook",
+      "\"On Mars\" board game official components cards FAQ",
+      "\"Eagle-Gryphon Games\" \"On Mars\" rules"
+    ],
+    "status": "reject_incomplete",
+    "evidence_file": "audit_evidence_v5/184267.md",
+    "pages": 32,
+    "missing": [
+      "components.1"
+    ],
+    "source_page_url": "https://www.eagle-gryphon.com/products/on-mars",
+    "edition": "On Mars (2020), Eagle-Gryphon Games, CSV184267. No alternative edition row; original current linked2020 rules plus reference. Unrelated other titles containing On Mars excluded.",
+    "reason": "Required rules24+reference8=32 physical pages read, all six coverage categories checked. Components.1 fails: publisher inventory and corep3 state12 First Colonist cards combined; corep24 requires separate A and B decks but neither source nor reference identifies the quantity of each deck. No official supplementary quantity breakdown found. Exact per-deck quantity is required by the frozen protocol and cannot be replaced by placeholder card values. Other coverage and components2–4 verified."
+  },
+  "161533": {
+    "bgg_id": 161533,
+    "name": "Lisboa",
+    "group": "very_heavy",
+    "queue_position": 15,
+    "review_date": "2026-12-06",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Lisboa\" board game official rules English PDF",
+      "\"Lisboa\" board game publisher rulebook",
+      "\"Lisboa\" board game official components cards FAQ",
+      "\"Eagle-Gryphon Games\" \"Lisboa\" rules"
+    ],
+    "status": "reject_incomplete",
+    "evidence_file": "audit_evidence_v5/161533.md",
+    "pages": 27,
+    "source_page_url": "https://www.eagle-gryphon.com/collections/shop-products/products/lisboa-deluxe-edition-includes-upgrade-pack?_fid=677bca3cb&_pos=100&_ss=c",
+    "edition": "Lisboa (2017), Eagle-Gryphon Games, CSV161533. Same original game in current2021 printing; no alternative edition row. Mercado de Lisboa (2021,262477) is separate.",
+    "missing": [
+      "actions",
+      "scoring",
+      "special_rules",
+      "components.1",
+      "components.3"
+    ],
+    "reason": "Official current core24, solo2 and required two-player/variants sheet1 read (27 physical pages). Checked all six categories. Core repeatedly delegates Treasury-card actions/benefits, Clergy exceptions and Decree-scoring effect categories to Player Aid bookpp5–7; these categories are not fully explained in the linked official rule PDFs or other located official material. The official English folder contains only core/solo/stretch sheet, and publisher-domain searches/archive discovery found no component-effect glossary. Thus actions, scoring, special_rules and components.3 fail. Components.1 also fails:82 Political cards are combined across four period decks, with no blue/purple per-deck counts; red/brown displays20each are specified. Setup,terminal and component structures/board use verified. This is absent official rules coverage, not a failed URL retrieval."
+  },
+  "163068": {
+    "bgg_id": 163068,
+    "name": "Trickerion: Legends of Illusion",
+    "group": "very_heavy",
+    "queue_position": 16,
+    "review_date": "2026-12-06",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Trickerion: Legends of Illusion\" board game official rules English PDF",
+      "\"Trickerion: Legends of Illusion\" board game publisher rulebook",
+      "\"Trickerion: Legends of Illusion\" board game official components cards FAQ",
+      "\"Mindclash Games\" \"Trickerion: Legends of Illusion\" rules"
+    ],
+    "status": "reject_incomplete",
+    "evidence_file": "audit_evidence_v5/163068.md",
+    "pages": 28,
+    "source_page_url": "https://us.shop.mindclashgames.com/product/trickerion-legends-of-illusion/",
+    "edition": "Trickerion: Legends of Illusion (2015), Mindclash Games/APE Games, CSV163068, original retail game with current2019 revised rules. Separate Kickstarter Exclusive Legend Box (2015,340374) excluded.",
+    "missing": [
+      "actions",
+      "special_rules",
+      "components.3"
+    ],
+    "reason": "Official original-retail revised rulebook28physical pages read, including Dark Alley,appendices and illustrations. Core action system,setup,end/scoring,all8magicianabilities and16endgameTricks verified. But the book gives only sample Special Assignment effects and delegates all27Prophecy interpretations to the Magician Workbook; neither complete Special Assignment effect categories nor Prophecy rule changes are explained in located official material. Publisher product pages and official/archive discovery provided no accessible effect library/workbook URL. Full action/exception coverage and components.3 therefore fail; other component points and standard scoring verified. Optional later expansion/solo rules and separate Legend Box were not substituted."
+  },
+  "55690": {
+    "bgg_id": 55690,
+    "name": "Kingdom Death: Monster",
+    "group": "very_heavy",
+    "queue_position": 17,
+    "review_date": "2026-12-06",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Kingdom Death: Monster\" board game official rules English PDF",
+      "\"Kingdom Death: Monster\" board game publisher rulebook",
+      "\"Kingdom Death: Monster\" board game official components cards FAQ",
+      "\"Kingdom Death\" \"Kingdom Death: Monster\" rules"
+    ],
+    "status": "reject_access",
+    "evidence_file": "audit_evidence_v5/55690.md",
+    "source_page_url": "https://shop.kingdomdeath.com/collections/core-collection/products/kingdom-death-monster-1-5",
+    "edition": "Kingdom Death: Monster (2015), Kingdom Death, CSV55690. No separate edition row found; current product serves1.6.",
+    "reason": "All four queries and official product/downloads/FAQ/Living Glossary/rules pages checked; no complete official English base rulebook PDF found. Official archive PDF discovery recovered Book-3-19.pdf, but it is a20-page Challenge Scenarios supplement requiring the core game, not its rules. Other official files are record sheets,painting/pattern guides or updates. Physical hardcover235-page product claim is not a verified PDF page count; no base total recorded. Later checks not reached."
+  },
+  "284378": {
+    "bgg_id": 284378,
+    "name": "Kanban EV",
+    "group": "very_heavy",
+    "queue_position": 18,
+    "review_date": "2026-12-06",
+    "audit_protocol": "heavy-w3.5to5-p4to50-browser-v5",
+    "queries": [
+      "\"Kanban EV\" board game official rules English PDF",
+      "\"Kanban EV\" board game publisher rulebook",
+      "\"Kanban EV\" board game official components cards FAQ",
+      "\"Eagle-Gryphon Games\" \"Kanban EV\" rules"
+    ],
+    "status": "pass",
+    "evidence_file": "audit_evidence_v5/284378.md",
+    "pages": 32,
+    "source_page_url": "https://www.eagle-gryphon.com/collections/shop-products/products/kanban-ev?_fid=b46742200&_pos=91&_ss=c",
+    "source_identity": "Eagle-Gryphon Games official Kanban EV product page links the English Google Drive folder containing Rulesv12 and Solo Rules & Reference Bookv14. Public download IDs/names read from that linked folder; publisher inventory agrees with PDF component lists.",
+    "edition": "Kanban EV (2020), Eagle-Gryphon Games, CSV284378. Current2021print/2022PDF packaging of EV rules; corep23 explicitly distinguishes Automotive Revolution/Driver's Edition. Separate Kanban: Driver's Edition (2014,109276) and unrelated Kanban Menu (2019,277018) excluded.",
+    "pdf_docs": [
+      {
+        "url": "https://drive.google.com/uc?export=download&id=1Il-Xvvno94w3mh-a5J9ygQXXAs7WN9Jz",
+        "pages": 24,
+        "verification": "browser",
+        "evidence": "Publisher-linked Kanban EV Rulesv12 publicdownload, online urllib to memory+pypdf07:08:27UTC2026-12-06:24physical pages, all read including cover,credits,variants,changes,finalscoring. PrintedOctober2021; metadataJune2022. PDFium diagramspp3,6,12 inspected07:09:42UTC; no PDF saved."
+      },
+      {
+        "url": "https://drive.google.com/uc?export=download&id=1meZNyBXdgPHAAQN5aIcsYhcp6Vz_D6wt",
+        "pages": 8,
+        "verification": "browser",
+        "evidence": "Publisher-linked ReferenceBookv14 online fetch to memory+pypdf07:08:28UTC:8physical pages, all read. Contains complete required solo and component-effect glossary, with optional expansion material embeddedp6 counted in full. Referencep7 rendered/inspected07:09:42UTC. No PDF saved."
+      }
+    ],
+    "required_html": [
+      {
+        "url": "https://www.eagle-gryphon.com/collections/shop-products/products/kanban-ev?_fid=b46742200&_pos=91&_ss=c",
+        "evidence": "Official Rulebooks & Downloads link48 and base/solo component inventory establish provenance and type quantities.",
+        "archive_evidence": "Retrieved2026-12-06; showed Rules/Reference English folder plus complete base and solo inventory."
+      }
+    ],
+    "coverage": {
+      "setup": {
+        "complete": true,
+        "evidence": "Corepp3–7: inventory,allboard/track/deck/randomsetup,playerresources/locks/garage/hand/initialPP,orientation/start/certification; referencep2 complete solo changes."
+      },
+      "actions": {
+        "complete": true,
+        "evidence": "Corepp7–21:department selection/work Shifts,training,all5departments/tasks,conveyors/cars/upgrades/Sandra/Meetings. Referencepp2–5 complete two-colleague AI;pp7–8 bonus/icon/goal meanings."
+      },
+      "terminal": {
+        "complete": true,
+        "evidence": "Corep21:Week/Cycle thresholds2and3,finishday including scoring/Meeting. Referencepp4–5 immediate solo firing at evaluation checkpoints and positive final-score victory; optionaldifficulty termination explicit."
+      },
+      "scoring": {
+        "complete": true,
+        "evidence": "Corepp13–24:assembly/upgrades/Sandra/week/meetings/final6steps,trainingties,3winner tiebreakers/sharedposition; referencepp4–5soloPP/ranks andpp7–8allFinal/Performancegoalcategories."
+      },
+      "special_rules": {
+        "complete": true,
+        "evidence": "Corepp4,7–23:limitedcomponents,deferredbooks/vouchers/bankedshifts,4shiftcap,Recycling/timing,upgradedpartpriority,doubleupgrade,Speechhandling,Sandra/two-threeplayer/garagevariants;referencepp2–8soloexceptions,difficulties,certifications andfullbonusicons."
+      },
+      "components": {
+        "complete": true,
+        "evidence": "Corep3 and referencep2 full base+solo type quantities;corepp4–24 and referencepp2–8 field/icon/effect/boarduse. All goals/bonus categories and AI fields resolved; inventory/citations in evidence."
+      }
+    },
+    "review_notes": [
+      "Conventions: use seeded shuffles/random start/goal/tile placement and explicit player choices at allowed conveyor forks and AI Recycling ties. All component supplies are limited per corep4. Keep deferred resources unavailable until the permitted later turn; preserve separate turn-end and Meeting windows. Required8-page Reference is a rule/effect supplement, not a standalone quick-reference substitute; standalone PlayerAid/SoloPlayerAid files were not used.",
+      "data_gaps: individual Kanban Order card six-part layouts/orientations; individual Performance Goal part-pair and garage-pair assignments and untranscribed card multipliers; Factory Goal thresholds, Demand model/token values, Award and Expert Garage bonus payload distributions; untranscribed printed certification/training/upgrade-track benefits and numeric values; exact Assembly conveyor graph, track/overlay layout and player-board printed values. All field structures, icon meanings and effect categories are defined."
+    ]
+  }
+}

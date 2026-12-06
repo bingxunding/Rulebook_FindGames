@@ -20,9 +20,9 @@ from urllib.parse import urlparse
 
 
 FIELDS = ("id", "type", "name", "usersrated", "numweights", "averageweight")
-QUOTAS = {"simple": 6, "medium": 4}
+QUOTAS = {"heavy": 5, "very_heavy": 5}
 COVERAGE_FIELDS = ("setup", "actions", "terminal", "scoring", "special_rules", "components")
-REJECT_STATUSES = frozenset({"reject_pages", "reject_access", "reject_incomplete", "reject_identity"})
+REJECT_STATUSES = frozenset({"reject_pages", "reject_access", "reject_incomplete", "reject_identity", "reject_retrieval"})
 ALIASES = {
     "id": {"id", "bggid", "objectid", "boardgameid"},
     "type": {"type", "itemtype", "objecttype"},
@@ -168,9 +168,9 @@ def build_queues(rows_or_bytes: bytes | Iterable[Mapping[str, Any]]) -> dict[str
         numweights = _integer(row["numweights"])
         if row["type"] != "boardgame" or weight is None or usersrated is None or numweights is None:
             continue
-        if not Decimal("1") <= weight < Decimal("3") or usersrated < 1000 or numweights < 30:
+        if not Decimal("3.5") <= weight < Decimal("5") or usersrated < 1000 or numweights < 30:
             continue
-        group = "simple" if weight < Decimal("2") else "medium"
+        group = "heavy" if weight < Decimal("4") else "very_heavy"
         queues[group].append({"bgg_id": game_id, "name": row["name"],
                               "weight": row["averageweight"], "usersrated": usersrated,
                               "numweights": numweights})
@@ -256,8 +256,8 @@ def validate_pass_review(review: Mapping[str, Any], *, local_root: Path | None =
                     raise SelectionError(f"Missing or escaping local PDF: {relative}")
                 if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
                     raise SelectionError(f"Changed PDF invalidates review: {relative}")
-    if not 1 <= page_total <= 9:
-        raise SelectionError("Pass review original PDF burden must total 1–9 physical pages")
+    if not 4 <= page_total <= 50:
+        raise SelectionError("Pass review original PDF burden must total 4–50 physical pages")
     html_docs = review.get("required_html")
     if not isinstance(html_docs, list):
         raise SelectionError("required_html must be an explicit list, including when empty")
@@ -282,7 +282,7 @@ def select_reviewed(queues: Mapping[str, list[Mapping[str, Any]]],
     rejections. Every consumed pass is validated independently of its label.
     """
     if set(queues) != set(QUOTAS):
-        raise SelectionError("Queues must contain exactly simple and medium strata")
+        raise SelectionError("Queues must contain exactly heavy and very_heavy strata")
     review_map: dict[int, Mapping[str, Any]] = {}
     for key, review in reviews.items():
         game_id = _integer(key, positive=True)
@@ -379,7 +379,7 @@ def json_download(label, value, filename):
 def render_report(result, reviews, fingerprints, counts):
     total = len(result['selected'])
     completed = result['complete']
-    lower = sum(g['group'] == 'simple' for g in result['selected'])
+    lower = sum(g['group'] == 'heavy' for g in result['selected'])
     rows = []
     for game in result['selected']:
         review = reviews[str(game['bgg_id'])]
@@ -390,7 +390,7 @@ def render_report(result, reviews, fingerprints, counts):
         if len(docs) > 1:
             pages += ' <small>(' + '+'.join(str(doc['pages']) for doc in docs) + ')</small>'
         complete = 'Yes*' + ('<br>' + faq_links if faq_links else '')
-        group = 'Simple' if game['group'] == 'simple' else 'Medium'
+        group = 'Heavy' if game['group'] == 'heavy' else 'Very heavy'
         reason = review.get('selection_reason') or review.get('selection_reason_zh') or 'All fixed eligibility gates passed.'
         reason = f'<span class="queue">Queue #{game["queue_position"]}</span>{esc(reason)}'
         cells = [f'<strong title="{esc(review["edition"])}">{esc(game["name"])}</strong>',
@@ -410,7 +410,7 @@ def render_report(result, reviews, fingerprints, counts):
         for i,doc in enumerate(review['pdf_docs'],1):
             sources += ' · '+anchor(f'Original PDF {i}',doc['url'])
         audit_details.append(f'<details class="audit-game"><summary>{esc(game["name"])} — {esc(review["edition"])}</summary><p>{sources}</p><ul>{details}</ul><p>{esc(review.get("review_notes", ""))}</p></details>')
-    method = '6 simple (Weight &lt;2) + 4 medium (2≤Weight&lt;3); first eligible games in each popularity-ordered queue.'
+    method = '5 heavy (3.5≤Weight&lt;4) + 5 very heavy (4≤Weight&lt;5); first eligible games in each popularity-ordered queue.'
     status = '10 games selected' if completed else f'Incomplete: {total}/10 — pending predecessors are never skipped'
     pending = '' if completed else '<p class="incomplete">'+esc(json.dumps(result['blocked'],ensure_ascii=False))+'</p>'
     fingerprint_lines = ''.join(f'<span><b>{esc(k)}</b> <code>{esc(v)}</code></span>' for k,v in fingerprints.items())
@@ -424,14 +424,14 @@ def render_report(result, reviews, fingerprints, counts):
 <h1>Board Game Candidates for Rulebook Research</h1>
 <p class="meta">Massimo Fioravanti meeting review | Politecnico di Milano | Review: 3–4 November 2026</p>
 <p class="intro">{method}</p>
-<div class="chips"><span class="chip">{status}</span><span class="chip">{lower} games below Weight 2</span><span class="chip">Original rule PDFs: 1–9 pages</span><span class="chip">Python discovery · frozen BGG-derived data</span></div>
+<div class="chips"><span class="chip">{status}</span><span class="chip">{lower} games below Weight 4</span><span class="chip">Original rule PDFs: 4–50 pages</span><span class="chip">Python discovery · frozen BGG-derived data</span></div>
 {pending}<div class="table-wrap"><table class="report-table"><colgroup><col style="width:16%"><col style="width:7%"><col style="width:6%"><col style="width:9%"><col style="width:9%"><col style="width:10%"><col style="width:12%"><col style="width:21%"></colgroup>
 <thead><tr><th>Game Name</th><th>BGG<br>Weight</th><th>BGG<br>Link</th><th>Rulebook<br>Pages</th><th>Rules<br>PDF</th><th>Rules<br>Complete</th><th>Complexity<br>Group</th><th>Selection Reason</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>
 <div class="notes"><p>Weights are unrounded values from the independent {anchor('BGG-derived dataset, version 4',SOURCE_METADATA['landing_url'])}, released 1 February 2025; they are not live BGG readings. Original source: {SOURCE_METADATA['raw_rows']:,} records. Base-game candidates require ≥1,000 user ratings and ≥30 weight votes.</p>
 <p>*“Yes” records an explicit source-based, LLM-assisted completeness review. Required FAQs and every mandatory PDF supplement are linked. Counts include all physical pages in original files; authored introductions are never used as rulebooks.</p>
 <p>Display order: Weight ↑, BGG ID ↑. Selection order: user-rating count ↓, BGG ID ↑, separately within each stratum. Mechanism descriptions explain research value and do not affect selection.</p></div>
 <details class="method"><summary>Selection methodology, source evidence &amp; ordered audit trail</summary>
-<p>Candidate discovery is independent of review annotations: all {counts['simple']:,} simple and {counts['medium']:,} medium candidates are generated from the data before rule lookup. The first 6/4 explicit passes are retained; a missing or pending preceding review blocks completion. Current official English base rules are inspected under the frozen protocol; older layouts and retailer mirrors cannot rescue a rejected current edition.</p>
+<p>Candidate discovery is independent of review annotations: all {counts['heavy']:,} heavy and {counts['very_heavy']:,} very heavy candidates are generated from the data before rule lookup. The first 5/5 explicit passes are retained; a missing or pending preceding review blocks completion. Current official English base rules are inspected under the frozen protocol; older layouts and retailer mirrors cannot rescue a rejected current edition.</p>
 <p>{json_download('Download full candidate queues',counts['queues'],'candidate_queues.json')} · {json_download('Download audit records',reviews,'audit_records.json')} · {json_download('Download selection trace',result,'selection_result.json')}</p>
 <table><thead><tr><th>Group</th><th>Position</th><th>Game</th><th>Decision</th><th>Recorded reason</th></tr></thead><tbody>{''.join(trace_rows)}</tbody></table>
 {''.join(audit_details)}<div class="hashes">{fingerprint_lines}</div>
@@ -466,7 +466,7 @@ def main(argv=None):
         print('PASS: independently downloaded raw CSV matches both original and normalized fingerprints.')
     queues = build_queues(snapshot)
     (args.out_dir/'candidate_queues.json').write_bytes(canonical_json_bytes(queues))
-    print(f'Discovery: simple={len(queues["simple"])}; medium={len(queues["medium"])}; queue_sha256={canonical_sha256(queues)}')
+    print(f'Discovery: heavy={len(queues["heavy"])}; very_heavy={len(queues["very_heavy"])}; queue_sha256={canonical_sha256(queues)}')
     if args.discover_only:
         print('Discovery complete; no rule-audit annotations were read.')
         return 0
@@ -487,7 +487,7 @@ def main(argv=None):
     fingerprints = {'data_projection_sha256':canonical_sha256(snapshot),'audit_records_sha256':canonical_sha256(reviews),'candidate_queues_sha256':canonical_sha256(queues),'protocol_sha256':canonical_sha256(unpack(PACKED_PROTOCOL))}
     payload = {'source':SOURCE_METADATA,'fingerprints':fingerprints,**result}
     (args.out_dir/'selection_result.json').write_bytes(canonical_json_bytes(payload))
-    html_bytes = render_report(result, reviews, fingerprints, {'simple':len(queues['simple']),'medium':len(queues['medium']),'queues':queues}).encode('utf-8')
+    html_bytes = render_report(result, reviews, fingerprints, {'heavy':len(queues['heavy']),'very_heavy':len(queues['very_heavy']),'queues':queues}).encode('utf-8')
     (args.out_dir/'game_selection_report.html').write_bytes(html_bytes)
     for game in result['selected']:
         print(f'{game["bgg_id"]}\t{game["name"]}\t{game["weight"]}\t{game["pdf_pages"]} PDF pages\t{game["group"]} queue #{game["queue_position"]}')
@@ -495,7 +495,7 @@ def main(argv=None):
     if not result['complete']:
         print('INCOMPLETE: quota shortfalls',json.dumps(result['shortfalls']),'; blocked predecessors',json.dumps(result['blocked']))
         return 2
-    print('PASS: 10 selected; exactly 6 with Weight <2; all Weight <3; all explicit audits have 1–9 original PDF pages.')
+    print('PASS: 10 selected; exactly 5 with 3.5≤Weight<4 and 5 with 4≤Weight<5; all explicit audits have 4–50 original PDF pages.')
     return 0
 
 
